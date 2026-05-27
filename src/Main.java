@@ -1,6 +1,11 @@
-public class Main {
+import frames.LoginFrame;
+import javax.swing.UIManager;
 
+public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello");
+        try {
+            UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+        } catch (Exception e) {}
+        java.awt.EventQueue.invokeLater(() -> new LoginFrame().setVisible(true));
     }
 }
